@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp1",
+      "top": 733.2,
+      "left": -1057.8,
+      "attrs": {
+        "env": "micropython-20260406-v1.28.0"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 662.4,
+      "left": -1082.8,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 842.75,
+      "left": -913.8,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 941,
+      "left": -865.8,
+      "attrs": {
+        "color": "green",
+        "xray": "1"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 754.8,
+      "left": -1190.4,
+      "attrs": {
+        "volume": "0.1"
+      }
+    },
+    {
+      "type": "wokwi-servo",
+      "id": "servo1",
+      "top": 600,
+      "left": -1000,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "esp1:18",
+      "r1:1",
+      "green",
+      [
+        "h33.64",
+        "v-38.4"
+      ]
+    ],
+    [
+      "r1:2",
+      "led1:A",
+      "green",
+      [
+        "v-144",
+        "h-193.2"
+      ]
+    ],
+    [
+      "led1:C",
+      "esp1:GND.1",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "btn1:1.l",
+      "esp1:4",
+      "green",
+      [
+        "h-38.4",
+        "v-57.6"
+      ]
+    ],
+    [
+      "btn1:2.l",
+      "esp1:GND.2",
+      "green",
+      [
+        "h-67.2",
+        "v-211"
+      ]
+    ],
+    [
+      "bz1:1",
+      "esp1:GND.1",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "bz1:2",
+      "esp1:23",
+      "green",
+      [
+        "v9.6",
+        "h47.6"
+      ]
+    ],
+    [
+      "esp1:13",
+      "servo1:PWM",
+      "orange",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "servo1:V+",
+      "esp1:5V",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "servo1:GND",
+      "esp1:GND.1",
+      "black",
+      [
+        "v0"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}
